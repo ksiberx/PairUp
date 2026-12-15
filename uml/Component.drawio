@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="wPRjerbtTJZDqNtgAYeI">
+    <mxGraphModel dx="1898" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-5" edge="1" parent="1" source="p2bBWXNwmqiiErSo1lc_-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="p2bBWXNwmqiiErSo1lc_-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-1" parent="1" style="html=1;whiteSpace=wrap;" value="&lt;b&gt;PairUp.UI&lt;/b&gt;&lt;div&gt;WPF/MVVM&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="110" x="-513" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-7" edge="1" parent="1" source="p2bBWXNwmqiiErSo1lc_-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="p2bBWXNwmqiiErSo1lc_-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-2" parent="1" style="html=1;whiteSpace=wrap;" value="&lt;b&gt;PairUp.Core&lt;/b&gt;&lt;div&gt;AuthService, MatchingService, RequestService, ChatService, SessionService&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="260" x="-588" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-9" edge="1" parent="1" source="p2bBWXNwmqiiErSo1lc_-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="p2bBWXNwmqiiErSo1lc_-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-3" parent="1" style="html=1;whiteSpace=wrap;" value="&lt;b&gt;PairUp.Data&lt;/b&gt;&lt;div&gt;DbContext, LINQ, Модели данных, Миграции&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="200" x="-558" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-4" parent="1" style="html=1;whiteSpace=wrap;" value="SQL Server Express" vertex="1">
+          <mxGeometry height="50" width="131" x="-523.5" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-6" parent="1" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Вызов бизнес логики&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="26" width="80" x="-443" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-8" parent="1" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Доступ к данным&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="26" width="80" x="-453" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-10" parent="1" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;TCP/IP, SQL&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="26" width="80" x="-463" y="547" as="geometry" />
+        </mxCell>
+        <mxCell id="p2bBWXNwmqiiErSo1lc_-18" parent="1" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" value="Component diagram" vertex="1">
+          <mxGeometry height="26" width="80" x="-498" y="210" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
