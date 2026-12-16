@@ -1,0 +1,82 @@
+
+CREATE DATABASE PairUpDB;
+GO
+USE PairUpDB;
+GO
+
+CREATE TABLE Users (
+    UserId INT IDENTITY(1,1) PRIMARY KEY,
+    Login NVARCHAR(50) NOT NULL UNIQUE,
+    PasswordHash VARBINARY(32) NOT NULL,
+    PasswordSalt VARBINARY(16) NOT NULL,
+    PasswordIterations INT NOT NULL,
+    Name NVARCHAR(100) NOT NULL,
+    GroupName NVARCHAR(50) NOT NULL,
+    TimeZoneId NVARCHAR(100) NOT NULL
+);
+
+CREATE TABLE Subjects (
+    SubjectId INT IDENTITY(1,1) PRIMARY KEY,
+    Name NVARCHAR(100) NOT NULL UNIQUE
+);
+
+CREATE TABLE Goals (
+    GoalId INT IDENTITY(1,1) PRIMARY KEY,
+    Name NVARCHAR(100) NOT NULL UNIQUE
+);
+
+CREATE TABLE UserSubjects (
+    UserId INT NOT NULL,
+    SubjectId INT NOT NULL,
+    PRIMARY KEY (UserId, SubjectId),
+    FOREIGN KEY (UserId) REFERENCES Users(UserId),
+    FOREIGN KEY (SubjectId) REFERENCES Subjects(SubjectId)
+);
+
+CREATE TABLE UserGoals (
+    UserId INT NOT NULL,
+    GoalId INT NOT NULL,
+    PRIMARY KEY (UserId, GoalId),
+    FOREIGN KEY (UserId) REFERENCES Users(UserId),
+    FOREIGN KEY (GoalId) REFERENCES Goals(GoalId)
+);
+
+CREATE TABLE AvailabilitySlots (
+    SlotId INT IDENTITY(1,1) PRIMARY KEY,
+    UserId INT NOT NULL,
+    DayOfWeek TINYINT NOT NULL,
+    StartTime TIME NOT NULL,
+    EndTime TIME NOT NULL,
+    FOREIGN KEY (UserId) REFERENCES Users(UserId)
+);
+
+CREATE TABLE PartnerRequests (
+    RequestId INT IDENTITY(1,1) PRIMARY KEY,
+    SenderId INT NOT NULL,
+    ReceiverId INT NOT NULL,
+    Status NVARCHAR(20) NOT NULL,
+    CreatedAtUtc DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),
+    UpdatedAtUtc DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),
+    FOREIGN KEY (SenderId) REFERENCES Users(UserId),
+    FOREIGN KEY (ReceiverId) REFERENCES Users(UserId)
+);
+
+CREATE TABLE Chats (
+    ChatId INT IDENTITY(1,1) PRIMARY KEY,
+    RequestId INT NOT NULL UNIQUE,
+    CreatedAtUtc DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),
+    FOREIGN KEY (RequestId) REFERENCES PartnerRequests(RequestId)
+);
+
+CREATE TABLE Messages (
+    MessageId INT IDENTITY(1,1) PRIMARY KEY,
+    ChatId INT NOT NULL,
+    SenderId INT NOT NULL,
+    [Text] NVARCHAR(4000) NOT NULL,
+    SentAtUtc DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),
+    OperationId UNIQUEIDENTIFIER NOT NULL,
+    FOREIGN KEY (ChatId) REFERENCES Chats(ChatId),
+    FOREIGN KEY (SenderId) REFERENCES Users(UserId),
+    UNIQUE (SenderId, OperationId)
+);
+GO
