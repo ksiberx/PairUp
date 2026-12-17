@@ -7,12 +7,12 @@
 
 <h3 align="center">Диаграмма классов</h3>
 <p align="center">
-  <img src="uml/Class.drawio.png" width="450">
+  <img src="uml/Class.drawio.png" width="500">
 </p>
 
 <h3 align="center">Диаграмма компонентов</h3>
 <p align="center">
-  <img src="uml/Component.drawio.png" width="450">
+  <img src="uml/Component.drawio.png" width="250">
 </p>
 
 <h3 align="center">Диаграмма сущность-связь</h3>
