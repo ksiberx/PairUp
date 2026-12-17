@@ -2,7 +2,7 @@
 
 <h3 align="center">Диаграмма деятельности</h3>
 <p align="center">
-  <img src="uml/Activity.drawio.png" width="450">
+  <img src="uml/Activity.drawio.png" width="250">
 </p>
 
 <h3 align="center">Диаграмма классов</h3>
