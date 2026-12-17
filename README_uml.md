@@ -1,31 +1,31 @@
-<h1 align="center">UML Diagrams</h1>
+<h1 align="center">UML-диаграммы</h1>
 
-<h2 align="center">Activity Diagram</h2>
+<h3 align="center">Диаграмма деятельности</h3>
 <p align="center">
-  <img src="uml/Activity.drawio.png" width="800">
+  <img src="uml/Activity.drawio.png" width="650">
 </p>
 
-<h2 align="center">Class Diagram</h2>
+<h3 align="center">Диаграмма классов</h3>
 <p align="center">
-  <img src="uml/Class.drawio.png" width="800">
+  <img src="uml/Class.drawio.png" width="650">
 </p>
 
-<h2 align="center">Component Diagram</h2>
+<h3 align="center">Диаграмма компонентов</h3>
 <p align="center">
-  <img src="uml/Component.drawio.png" width="800">
+  <img src="uml/Component.drawio.png" width="650">
 </p>
 
-<h2 align="center">ER Diagram</h2>
+<h3 align="center">Диаграмма сущность-связь</h3>
 <p align="center">
-  <img src="uml/ER.drawio.png" width="800">
+  <img src="uml/ER.drawio.png" width="650">
 </p>
 
-<h2 align="center">Sequence Diagram</h2>
+<h3 align="center">Диаграмма последовательности</h3>
 <p align="center">
-  <img src="uml/Requence.drawio.png" width="800">
+  <img src="uml/Requence.drawio.png" width="650">
 </p>
 
-<h2 align="center">Use Case Diagram</h2>
+<h3 align="center">Диаграмма вариантов использования</h3>
 <p align="center">
-  <img src="uml/Use%20Case.drawio.png" width="800">
+  <img src="uml/Use%20Case.drawio.png" width="650">
 </p>
