@@ -19,5 +19,7 @@
 | 19.508-79 | Руководство по техническому обслуживанию | [19.508-79_rukovodstvo_po_tehnicheskomu_obsluzhivaniyu.md](19.508-79_rukovodstvo_po_tehnicheskomu_obsluzhivaniyu.md) | CP4 |
 | 19.301-79 | Программа и методика испытаний | [19.301-79_programma_i_metodika_ispytaniy.md](19.301-79_programma_i_metodika_ispytaniy.md) | CP4 |
 | 19.507-79 | Ведомость эксплуатационных документов | [19.507-79_vedomost_ekspluatatsionnyh_dokumentov.md](19.507-79_vedomost_ekspluatatsionnyh_dokumentov.md) | CP4 |
+| Доп. | Руководство администратора | [rukovodstvo_administratora.md](rukovodstvo_administratora.md) | CP4 |
+| Доп. | Руководство преподавателя | [rukovodstvo_prepodavatelya.md](rukovodstvo_prepodavatelya.md) | CP4 |
 
 Техническое задание хранится в этой же папке. Существующий файл ТЗ не заменяется.
